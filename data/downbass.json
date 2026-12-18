@@ -2,25 +2,24 @@
     "id": 8147005,
     "name": "Down Bass",
     "author": "Spectruh",
-    "creators": ["Exterys Valyrie", "WoodedGold"],
+    "creators": ["men", "to", "mald"],
     "verifier": "mlgmario13",
-    "verification": "https://youtu.be/7wzwCDjRzxk?si=tQxZ4VNUSkC0-v-6",
+    "verification": "https://youtu.be/7wzwCDjRzxk?si=AJa1mYaZ9vhpMwVn",
     "percentToQualify":
  "100",
     "password": "Open",
     "records": [
         {
             "user": "LelandtheOG",
-            "link": "https://youtu.be/CofFwfU-tJg?si=OnZjdmEc7yVBfG3a",
+            "link": "https://youtu.be/CofFwfU-tJg?si=zdxJLKZJFObDKegb",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Haak80",
+            "link": "https://www.youtube.com/watch?v=VCK0vIfyd_U",
             "percent": 100,
             "hz": 240
         }
     ]
-}, 
-{
-            "user": "Haak80",
-            "link": "https://youtu.be/VCK0vIfyd_U?si=MM101i7gnel46lID",
-            "percent": 100,
-            "hz": 240
 }
-
